@@ -71,5 +71,5 @@ BTX
 
 * Dynamically create ENV from .env in Dockerfile ; Move btx, burrito-test.sh, bashrc.txt to bin/ directory; (jijisa@iorchard.co.kr)
 * add tridentctl binary; (jijisa@iorchard.co.kr)
-* add enable_ceph values in case ceph is not in burrito cluster. ; change root's HOME to /data after login (/root/.bashrc) ; add s3cmd alias to expand s3cmd -c /root/.s3cfg; (jijisa@iorchard.co.kr)
+* add enable_ceph values. ; change root's HOME to /data after login (/root/.bashrc) ; add s3cmd alias to expand s3cmd -c /root/.s3cfg; (jijisa@iorchard.co.kr)
 
